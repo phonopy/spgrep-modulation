@@ -21,7 +21,7 @@ Other:
 - Coverage (matches CI): `uv run pytest --cov=src/spgrep_modulation --cov-report=xml tests/`
 - Build docs once: `uv run sphinx-build docs docs_build`
 
-CI (`.github/workflows/testing.yml`) runs Python 3.10–3.13 and **installs `spgrep` from its `develop` branch** rather than PyPI. If a test fails locally but passes in CI (or vice versa), suspect a `spgrep` API skew and check `develop` of `spglib/spgrep`.
+CI (`.github/workflows/testing.yml`) runs Python 3.10–3.13 and **installs `spgrep` from its `main` branch** rather than PyPI. If a test fails locally but passes in CI (or vice versa), suspect a `spgrep` API skew and check `main` of `spglib/spgrep`.
 
 ## Architecture
 
