@@ -13,7 +13,7 @@ license = { file = "LICENSE" }
 authors = [
   { name = "Kohei Shinohara", email = "kshinohara0508@gmail.com" },
 ]
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 classifiers = [
   # Full list: https://pypi.python.org/pypi?%3Aaction=list_classifiers
   "Development Status :: 2 - Pre-Alpha",
@@ -22,7 +22,6 @@ classifiers = [
   "Operating System :: OS Independent",
   "Programming Language :: Python",
   "Programming Language :: Python :: 3 :: Only",
-  "Programming Language :: Python :: 3.10",
   "Programming Language :: Python :: 3.11",
   "Programming Language :: Python :: 3.12",
   "Programming Language :: Python :: 3.13",

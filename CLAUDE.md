@@ -21,7 +21,7 @@ Other:
 - Coverage (matches CI): `uv run pytest --cov=src/spgrep_modulation --cov-report=xml tests/`
 - Build docs once: `uv run sphinx-build docs docs_build`
 
-CI (`.github/workflows/testing.yml`) runs Python 3.10–3.13 and **installs `spgrep` from its `develop` branch** rather than PyPI. If a test fails locally but passes in CI (or vice versa), suspect a `spgrep` API skew and check `develop` of `spglib/spgrep`.
+CI (`.github/workflows/testing.yml`) runs Python 3.11–3.13 and **installs `spgrep` from its `main` branch** rather than PyPI. If a test fails locally but passes in CI (or vice versa), suspect a `spgrep` API skew and check `main` of `spglib/spgrep`.
 
 ## Architecture
 
@@ -62,7 +62,7 @@ Module roles:
 
 ## Conventions specific to this repo
 
-- Python ≥ 3.10. `from __future__ import annotations` is used in modules with complex type hints.
+- Python ≥ 3.11. `from __future__ import annotations` is used in modules with complex type hints.
 - Ruff lint: `E`, `F`, `I`, `UP` enabled, `E501` ignored (line length 99). Most `D*` pydocstyle rules are disabled — don't add docstrings beyond what's already there just to satisfy a linter.
 - Numpy array shapes are documented inline in comments at non-trivial einsum/reshape sites; preserve and update them when editing those blocks.
 - The codebase uses `np.einsum(..., optimize="greedy")` deliberately for the irrep projection hot paths; don't replace with naive matmul without benchmarking.
