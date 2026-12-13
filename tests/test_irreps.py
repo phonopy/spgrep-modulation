@@ -57,7 +57,8 @@ def test_project_eigenmode_representation(request, ph_name, qpoint, num_irreps, 
     if num_irreps is not None:
         assert len(irreps) == num_irreps
     if num_basis is not None:
-        assert [len(b) for b in all_basis] == num_basis
+        # spgrep does not fix the order of the irreps it returns
+        assert sorted(len(b) for b in all_basis) == sorted(num_basis)
     assert sum(sum(len(bb) for bb in b) for b in all_basis) == len(primitive) * 3
 
     # Check irreps by characters
