@@ -43,7 +43,7 @@ jobs:
       uses: actions/checkout@v7
       with:
         repository: spglib/spgrep
-        ref: 'develop'
+        ref: 'main'
         path: "spgrep"
         fetch-depth: 0  # setuptools-scm
 
